@@ -1,0 +1,1 @@
+using conda it is to manage both venv and pip 
